@@ -13,7 +13,7 @@ WEBSITES = {
 }
 
 TARGET_SIZES = {"38", "40", "42", "43"}
-MAX_PRICE = 120.0
+MAX_PRICE = 150.0
 
 PAGE_SIZE = 250   # Shopify maximum per page
 MAX_PAGES = 20    # safety limit
